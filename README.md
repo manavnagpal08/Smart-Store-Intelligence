@@ -251,8 +251,8 @@ The included implementation is designed to minimize identity data:
 
 ## 📄 17. Detailed Documentation Links
 
-* **Phase 1 Documentation**: [`docs/phase1_computer_vision.md`](file:///C:/Users/275680/Desktop/java%20project%20v2/docs/phase1_computer_vision.md)
-* **Phase 2 Documentation**: [`docs/phase2_store_intelligence.md`](file:///C:/Users/275680/Desktop/java%20project%20v2/docs/phase2_store_intelligence.md)
-* **Phase 3 Documentation**: [`docs/phase3_backend_database_java.md`](file:///C:/Users/275680/Desktop/java%20project%20v2/docs/phase3_backend_database_java.md)
-* **Phase 4 Documentation**: [`docs/phase4_react_dashboard.md`](file:///C:/Users/275680/Desktop/java%20project%20v2/docs/phase4_react_dashboard.md)
-* **Phase 5 Final Completion Report**: [`docs/final_project_completion_report.md`](file:///C:/Users/275680/Desktop/java%20project%20v2/docs/final_project_completion_report.md)
+* **Phase 1 Documentation**: [`docs/phase1_computer_vision.md`](docs/phase1_computer_vision.md)
+* **Phase 2 Documentation**: [`docs/phase2_store_intelligence.md`](docs/phase2_store_intelligence.md)
+* **Phase 3 Documentation**: [`docs/phase3_backend_database_java.md`](docs/phase3_backend_database_java.md)
+* **Phase 4 Documentation**: [`docs/phase4_react_dashboard.md`](docs/phase4_react_dashboard.md)
+* **Phase 5 Final Completion Report**: [`docs/final_project_completion_report.md`](docs/final_project_completion_report.md)
